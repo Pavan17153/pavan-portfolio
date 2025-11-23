@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Protfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/e0fdb254ea.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+    <div id="header">
+        <div class="container">
+            <nav>
+                <img src="images/logo.png" class="logo">
+                <ul id="sidemenu">
+                    <li>
+                        <a href="#header">Home</a>
+                    </li>
+                    <li>
+                        <a href="#about">About</a>
+                    </li>
+                    <li>
+                        <a href="#services">Services</a>
+                    </li>
+                    <li>
+                        <a href="#portfolio">Protfolio</a>
+                    </li>
+                    <li>
+                        <a href="#contact">Contact</a>
+                    </li>
+                    <i class="fa-solid fa-xmark" onclick="closemenu()"></i>
+                </ul>
+                <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+            </nav>
+            <div class="header-txt">
+                <p>UI/UX Designer</p>
+                <h1>Hi,I'm <span>Pavan Kumar P </span>
+                    <br> From Bnagalore</h1>
+            </div>
+        </div>
+    </div>
+
+    <!-- --------------about------------- -->
+
+    <div id="about">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1"><img src="images/user.png" alt=""></div>
+                <div class="about-col-2">
+                    <h1 class="sub-tittle"> About Me</h1>
+                    <p>
+                        I am Pavan Kumar Pelluru, a Computer Science graduate with strong interest in software development, problem-solving, and full-stack development. I enjoy building real-time applications using React and Spring Boot, and I have worked on deep learning projects
+                        such as crime rate prediction and handwritten digit recognition. I am passionate about learning new technologies, improving my skills, and contributing effectively to the teams I work with as I grow in my IT career.
+                    </p>
+                    <div class="tab-titles">
+                        <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                        <p class="tab-links" onclick="opentab('experience')">Experience</p>
+                        <p class="tab-links" onclick="opentab('education')">Education</p>
+                    </div>
+                    <div class="tab-contents active-tab" id="skills">
+                        <ul>
+                            <li><span>UI / UX</span><br>Designing Web/App interfaces.</li>
+                            <li><span>Backend Developer</span><br>Bacakend Developer (springboot,node.js).</li>
+                            <li><span>Java Full Stack Developer</span><br>Designing Web Pages using both FrontEnd & BackEnd.</li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="experience">
+                        <ul>
+                            <li><span>06/25 - 08/25</span><br>Internship Designing Web interfaces.</li>
+                            <li><span>12/24 - 06/25</span><br> Training as Java Full stack Developer were <br>Designing Web Pages using both FrontEnd & BackEnd.</li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="education">
+                        <ul>
+                            <li><span>UI / UX</span><br>B Tech(CSE) Vel Tech University Chennai.</li>
+                            <li><span>2020</span><br>12th BSR Junior College Tirupathi.</li>
+                            <li><span>2018</span><br>10th Naryana E-Techno School Bnagalore.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- -------------------------------services.page-------------- -->
+    <div id="services">
+        <div class="container">
+            <h1 class="sub-tittle">My Services</h1>
+            <div class="services-list">
+                <div>
+                    <i class="fa-solid fa-code"></i>
+                    <h2>Web Design</h2>
+                    <p>My web design services include layout creation, color theme selection, responsive UI design, homepage & inner page design, banner/slider design, and design customization based on client requirements. I ensure every website is optimized
+                        for performance, SEO-friendly,and aligned with modern design standards. I also provide design revisions until clients are fully satisfied with the final output.</p>
+                    <a href="#">Learn more</a>
+                </div>
+                <div>
+                    <i class="fa-solid fa-crop-simple"></i>
+                    <h2>UI/UX Design</h2>
+                    <p>I provide intuitive and user-centered UI/UX design services that focus on creating seamless digital experiences. My approach combines creativity with usability, ensuring every interface is visually appealing, easy to navigate, and
+                        aligned with user needs. I design clean layouts, meaningful interactions, and smooth workflows that enhance user satisfaction and engagement.</p>
+                    <a href="#">Learn more</a>
+                </div>
+                <div>
+                    <i class="fa-brands fa-app-store"></i>
+                    <h2>App Design</h2>
+
+                    <p>I design mobile applications that are visually appealing, easy to use, and optimized for smooth user interaction. My app design approach focuses on simplicity, clarity, and a seamless user journey—ensuring that every screen is meaningful
+                        and every feature is easy to access. I blend modern UI trends with user-centered UX principles to create apps that feel intuitive and engaging from the very first tap.</p>
+                    <a href="#">Learn more</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- ---------------------portfolo------------- -->
+    <div id="portfolio">
+        <div class="container">
+            <h1 class="sub-tittle">My Work</h1>
+            <div class="work-list">
+                <div class="work">
+                    <img src="images/work-1.png" alt="work1">
+                    <div class="layer">
+                        <h3>Social Media App</h3>
+                        <p>A modern social media app that allows users to connect, share posts, message friends, and interact through likes, comments, and real-time notifications. It offers a clean interface, smooth navigation, and a secure experience for
+                            building meaningful digital connections.</p>
+                        <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="images/work-2.png" alt="work1">
+                    <div class="layer">
+                        <h3>Music App</h3>
+                        <p>A user-friendly music app that allows users to stream songs, create playlists, explore genres, and enjoy high-quality audio with a clean and intuitive interface.</p>
+                        <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="images/work-3.png" alt="work1">
+                    <div class="layer">
+                        <h3>Online Shopping App</h3>
+                        <p>An easy-to-use online shopping app that allows users to browse products, compare prices, add items to cart, and enjoy secure checkout—all in a clean and responsive interface.</p>
+                        <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+            </div>
+            <a href="#" class="btn">See more</a>
+        </div>
+    </div>
+
+    <!-- ----------------------------contact----------- -->
+    <div id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="contact-left">
+                    <h1 class="sub-tittle">Contact Me</h1>
+                    <p> <i class="fa-solid fa-paper-plane"></i>pellurupavankumar40@gmail.com</p>
+                    <p><i class="fa-solid fa-square-phone"></i>+91 9100624006</p>
+                    <div class="social-icons">
+                        <a href=""><i class="fa-brands fa-facebook"></i></a>
+                        <a href=""><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href=""><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://www.linkedin.com/in/pavan-kumar-pelluru-651b07267/"><i class="fa-brands fa-linkedin"></i></a>
+                    </div>
+                    <a href="images/my-cv.pdf" download class="btn btn2">Download CV</a>
+                </div>
+                <div class="contact-right">
+                    <form submit-to-google-sheet>
+                        <input type="text" name="Name" placeholder="Your Name" required>
+                        <input type="email" name="Email" placeholder="Your Email" required>
+                        <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                        <button type="submit" class="btn btn2">Submit</button>
+                    </form>
+                    <span class="msg"></span>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>
+                Copyright © Pelluru. Made with <i class="fa-solid fa-heart"></i> by Easy Tutorials</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
